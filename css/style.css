@@ -1,0 +1,80 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  padding: 20px;
+  background-color: lightgray;
+  border-radius: 10px;
+  gap: 20px;
+}
+
+.item {
+  position: relative;
+  flex: 1 1 45%;
+  padding: 40px 20px;
+  color: white;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hombre {
+  background-image: url('../img/ropaHombre.jpg');
+}
+
+.mujer {
+  background-image: url('../img/ropamujer.jpeg');
+}
+.deportivo {
+  background-image: url('../img/ropadeportiva.jpg');
+}
+.casual {
+  background-image: url('../img/ropacasual.jpeg');
+}
+
+
+.capa {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); 
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+  z-index: 1;
+}
+
+
+.item:hover .capa {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+
+.item h2,
+.item ul {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  text-align: center;
+}
+
+.item ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.item a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.item a:hover {
+  color: #00bcd4;
+}
